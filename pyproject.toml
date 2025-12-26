@@ -1,0 +1,13 @@
+[project]
+name = "album-cover-wallpaper"
+version = "1.0.0"
+description = "Generate a double-wide 4K wallpaper from four album covers"
+requires-python = ">=3.8"
+dependencies = [
+    "pillow>=10.0.0",
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+    "lxml>=4.9.0",
+]
+
+
